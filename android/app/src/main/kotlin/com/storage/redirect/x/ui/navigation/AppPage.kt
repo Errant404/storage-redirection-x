@@ -10,5 +10,4 @@ sealed interface AppPage : Serializable {
     data object Logs : AppPage
     data object About : AppPage
     data object Licenses : AppPage
-    data object Update : AppPage
 }

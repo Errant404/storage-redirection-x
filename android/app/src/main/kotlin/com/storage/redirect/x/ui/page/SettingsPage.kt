@@ -54,7 +54,6 @@ fun SettingsPage(
     onOpenTheme: () -> Unit,
     onOpenLogs: () -> Unit,
     onOpenAbout: () -> Unit,
-    onOpenUpdate: () -> Unit,
     bottomInnerPadding: androidx.compose.ui.unit.Dp = 0.dp,
 ) {
     val context = LocalContext.current
@@ -115,7 +114,6 @@ fun SettingsPage(
         onOpenTheme = onOpenTheme,
         onOpenLogs = onOpenLogs,
         onOpenAbout = onOpenAbout,
-        onOpenUpdate = onOpenUpdate,
         bottomInnerPadding = bottomInnerPadding,
     )
 }
@@ -127,7 +125,6 @@ private fun SettingsPageMiuix(
     onOpenTheme: () -> Unit,
     onOpenLogs: () -> Unit,
     onOpenAbout: () -> Unit,
-    onOpenUpdate: () -> Unit,
     bottomInnerPadding: androidx.compose.ui.unit.Dp = 0.dp,
 ) {
     val context = LocalContext.current
@@ -327,13 +324,6 @@ private fun SettingsPageMiuix(
                     startAction = { PreferenceIcon(AppIcons.Info) },
                     modifier = Modifier.testTag("settings_about_entry"),
                     onClick = onOpenAbout
-                )
-
-                ArrowPreference(
-                    title = stringResource(R.string.settings_update),
-                    startAction = { PreferenceIcon(AppIcons.Update) },
-                    modifier = Modifier.testTag("settings_update_entry"),
-                    onClick = onOpenUpdate
                 )
             }
 

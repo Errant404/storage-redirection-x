@@ -47,7 +47,7 @@ import top.yukonga.miuix.kmp.preference.ArrowPreference
 import top.yukonga.miuix.kmp.theme.MiuixTheme
 import top.yukonga.miuix.kmp.utils.overScrollVertical
 
-private const val PROJECT_REPOSITORY_URL = "https://github.com/Kindness-Kismet/Storage-redirection-X-Public"
+private const val PROJECT_REPOSITORY_URL = "https://github.com/Errant404/storage-redirection-x"
 
 // 应用图标底板与图标尺寸，及其与顶栏的间距
 private val ABOUT_ICON_CONTAINER_SIZE = 88.dp

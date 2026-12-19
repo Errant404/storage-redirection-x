@@ -237,20 +237,6 @@
     <plurals name="notification_restore_failed_text">
         <item quantity="other">恢复未完全生效：已恢复 %1$d 个应用</item>
     </plurals>
-    <string name="settings_update">检查更新</string>
-    <string name="settings_update_check_on_launch">启动时检查更新</string>
-    <string name="settings_update_check_now">立即检查</string>
-    <string name="settings_update_checking">检查中…</string>
-    <string name="settings_update_latest">已是最新版本</string>
-    <string name="settings_update_download">前往下载</string>
-    <string name="settings_update_failed">检查更新失败</string>
-    <string name="settings_update_toast">发现新版本：v%1$s</string>
-    <string name="settings_update_dialog_title">发现新版本 v%1$s</string>
-    <string name="settings_update_not_now">暂不更新</string>
-    <string name="settings_update_open_failed">无法打开下载页面</string>
-    <string name="settings_update_channel">更新通道</string>
-    <string name="settings_update_channel_stable">正式版</string>
-    <string name="settings_update_channel_test">测试版</string>
     <string name="settings_about">关于</string>
     <string name="settings_open_source_licenses">开源协议</string>
     <string name="about_project_repository">项目主页</string>
