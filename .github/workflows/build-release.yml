@@ -240,20 +240,20 @@ jobs:
       - name: Upload Zygisk module
         uses: actions/upload-artifact@v7.0.1
         with:
+          name: zygisk-${{ matrix.abi }}
           path: build/zygisk/Storage-Redirect-X_v*-${{ matrix.abi }}.zip
           archive: false
           if-no-files-found: error
           retention-days: 30
-          overwrite: true
 
       - name: Upload release APK
         uses: actions/upload-artifact@v7.0.1
         with:
+          name: apk-${{ matrix.abi }}
           path: build/apk/Storage-Redirect-X_*_${{ matrix.abi }}.apk
           archive: false
           if-no-files-found: error
           retention-days: 30
-          overwrite: true
 
   check:
     name: Static checks
