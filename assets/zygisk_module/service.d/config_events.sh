@@ -278,6 +278,7 @@ handle_config_changes() {
 
 start_package_event_collector() {
   (
+    trap 'exit 0' TERM INT
     mkdir -p "$APPS_CONFIG_DIR"
     sync_shared_config_dir
     sync_uninstalled_app_configs
@@ -312,6 +313,7 @@ start_package_event_collector() {
 
 start_config_event_collector() {
   (
+    trap 'exit 0' TERM INT
     tmp_old_state="$LOGS_DIR/.config_apps_state.old"
     tmp_new_state="$LOGS_DIR/.config_apps_state.new"
     # 启动时建立状态基线，避免把旧配置当作新增事件处理。

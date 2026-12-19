@@ -30,7 +30,7 @@ resolve_logd_bin_path() {
 
 start_log_daemon() {
   ensure_log_files
-  stop_collector_by_pid_file "$LOGD_PID_FILE"
+  stop_collector_by_pid_file "$LOGD_PID_FILE" "$LOGD_BIN_NAME"
 
   logd_bin=$(resolve_logd_bin_path) || {
     log -p e -t Boot "resolve log daemon abi failed"
