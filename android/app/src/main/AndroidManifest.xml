@@ -9,8 +9,6 @@
         tools:ignore="QueryAllPackagesPermission" />
     <!-- 通知 -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-    <!-- 网络访问 -->
-    <uses-permission android:name="android.permission.INTERNET" />
 
     <application
         android:name=".SrxApplication"
