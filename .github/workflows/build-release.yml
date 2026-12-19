@@ -237,13 +237,20 @@ jobs:
               raise SystemExit(f'Missing or empty APK: {apk_file}')
           print(f'Validated: {module_zip.name} and {apk_file.name}')
 
-      - name: Upload build artifacts
+      - name: Upload Zygisk module
         uses: actions/upload-artifact@v7.0.1
         with:
-          name: storage-redirect-x-${{ matrix.abi }}
-          path: |
-            build/zygisk/*.zip
-            build/apk/*.apk
+          path: build/zygisk/Storage-Redirect-X_v*-${{ matrix.abi }}.zip
+          archive: false
+          if-no-files-found: error
+          retention-days: 30
+          overwrite: true
+
+      - name: Upload release APK
+        uses: actions/upload-artifact@v7.0.1
+        with:
+          path: build/apk/Storage-Redirect-X_*_${{ matrix.abi }}.apk
+          archive: false
           if-no-files-found: error
           retention-days: 30
           overwrite: true
